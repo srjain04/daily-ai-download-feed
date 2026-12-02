@@ -846,5 +846,16 @@ AI Generated</description>
     <pubDate>Tue, 01 Dec 2026 11:06:00 +0000</pubDate>
     <itunes:duration>777</itunes:duration>
   </item>
+  <item>  <itunes:image href="https://srjain04.github.io/daily-ai-download-feed/art/2026-12-02.jpg"/>
+
+    <title>The Daily AI Download — December 2, 2026</title>
+    <description>Amazon releases its first open-weight model, Ergo; OpenAI's models break Britain's hardest cyber range; and Anthropic and OpenAI both post proofs of a famous math problem.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/623945677472634/5941e1ba-fe34-4a40-a245-8da3262dc015/ep-8eb8a885-babf-4833-8af2-c8dad7f0fe65.mp3" length="5126526" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-8eb8a885-babf-4833-8af2-c8dad7f0fe65</guid>
+    <pubDate>Wed, 02 Dec 2026 11:05:14 +0000</pubDate>
+    <itunes:duration>638</itunes:duration>
+  </item>
 </channel>
 </rss>
