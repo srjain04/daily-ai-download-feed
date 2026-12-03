@@ -857,5 +857,16 @@ AI Generated</description>
     <pubDate>Wed, 02 Dec 2026 11:05:14 +0000</pubDate>
     <itunes:duration>638</itunes:duration>
   </item>
+  <item>  <itunes:image href="https://srjain04.github.io/daily-ai-download-feed/art/2026-12-03.jpg"/>
+
+    <title>The Daily AI Download — December 3, 2026</title>
+    <description>Eight tech giants warn the world to move to post-quantum encryption, Jeff Dean's Discovery Loop raises a $1.2 billion seed round, and Google's Gemini 4 Live answers in under half a second.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/623945677472634/5941e1ba-fe34-4a40-a245-8da3262dc015/ep-d2febd4e-7617-428b-9d9f-86c1561f413f.mp3" length="5566014" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-d2febd4e-7617-428b-9d9f-86c1561f413f</guid>
+    <pubDate>Thu, 03 Dec 2026 11:04:36 +0000</pubDate>
+    <itunes:duration>693</itunes:duration>
+  </item>
 </channel>
 </rss>
