@@ -923,5 +923,27 @@ AI Generated</description>
     <pubDate>Tue, 08 Dec 2026 11:02:13 +0000</pubDate>
     <itunes:duration>833</itunes:duration>
   </item>
+<item>  <itunes:image href="https://srjain04.github.io/daily-ai-download-feed/art/2026-12-09.jpg"/>
+
+    <title>The Daily AI Download — December 9, 2026</title>
+    <description>Nvidia's 10-Q deadline day, Microsoft asks Congress for AI safety law, Anthropic bans cryptanalysis with Claude, and Google's Nano Banana 3.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/623945677472634/5941e1ba-fe34-4a40-a245-8da3262dc015/ep-43cb40dd-c4fc-4127-91d3-4c0612a84b64.mp3" length="11536254" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-43cb40dd-c4fc-4127-91d3-4c0612a84b64</guid>
+    <pubDate>Wed, 09 Dec 2026 11:03:25 +0000</pubDate>
+    <itunes:duration>719</itunes:duration>
+  </item>
+<item>  <itunes:image href="https://srjain04.github.io/daily-ai-download-feed/art/2026-12-10.jpg"/>
+
+    <title>The Daily AI Download — December 10, 2026</title>
+    <description>Broadcom raises its AI forecast to $125B, Nvidia files its delayed 10-Q, Google's Gemini agent adds Claude and OpenAI, and Nscale pauses Anthropic's data center.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/623945677472634/5941e1ba-fe34-4a40-a245-8da3262dc015/ep-f6b2c427-a544-4b71-a1b3-721950083b92.mp3" length="11004414" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-f6b2c427-a544-4b71-a1b3-721950083b92</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>686</itunes:duration>
+  </item>
 </channel>
 </rss>
