@@ -1047,5 +1047,16 @@ AI Generated</description>
       <pubDate>Mon, 21 Dec 2026 11:01:13 +0000</pubDate>
       <itunes:duration>788</itunes:duration>
     </item>
+<item>
+      <itunes:image href="https://srjain04.github.io/daily-ai-download-feed/art/2026-12-22.jpg" />
+      <title>The Daily AI Download — December 22, 2026</title>
+      <description>Anthropic ships Claude 5.6 behind classifier fallbacks, OpenAI gates GPT-Ada and its cyber model, Congress sends chip controls to the president, and fake agent skills steal passwords.
+
+AI Generated</description>
+      <enclosure url="https://muse.ai/podcasts/media/623945677472634/5941e1ba-fe34-4a40-a245-8da3262dc015/ep-10fe227d-9e76-4750-945d-f8e30bf3e502.mp3" length="14317028" type="audio/mpeg" />
+      <guid isPermaLink="false">ep-10fe227d-9e76-4750-945d-f8e30bf3e502</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:56 +0000</pubDate>
+      <itunes:duration>893</itunes:duration>
+    </item>
 </channel>
 </rss>
